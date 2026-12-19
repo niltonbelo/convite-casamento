@@ -849,7 +849,7 @@ body::after {
   position: absolute;
   z-index: 0;
   color: #795638;
-  font-size: 2.8rem;
+  font-size: 4.2rem;
 }
 
 .calendar-day.wedding-day span {
