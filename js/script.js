@@ -13,18 +13,18 @@ const CONFIG = {
   introDateLabel: "11 . JUNHO . 2027",
   footerDateLabel: "11 . 06 . 2027",
   ceremony: {
-    time: "14h00",
+    time: "15h00",
     venue: "Paroquia Santa Cruz, Madeira, Luanda",
     mapsUrl: "https://maps.app.goo.gl/nkeQR6uKmtR9SRaC9"
   },
   reception: {
     time: "21h00",
-    venue: "Salao NB, Luanda",
-    mapsUrl: "https://www.google.com/maps/search/?api=1&query=Espa%C3%A7o+Exemplo+Luanda"
+    venue: "Salão de Festas Nosso Ninho, Talatona/Luanda",
+    mapsUrl: "https://maps.app.goo.gl/B3zvWRS9qpPwrNEn6"
   },
   dressCode: "Formal / Elegante",
   whatsappNumber: "244931770322", // SUBSTITUA pelo número que receberá as confirmações.
-  rsvpDeadline: "Confirme até 01 de Maio de 2027",
+  rsvpDeadline: "Confirme até 01 de Abril de 2027",
   whatsappIntro: "Olá! Estou a responder ao convite de casamento de"
 };
 
